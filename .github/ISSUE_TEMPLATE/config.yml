@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: mailto:hola@tribucibernetica.com
+    about: Do not post credentials, target details, or vulnerability evidence in a public issue.
+  - name: Project information and publication
+    url: https://www.tribucibernetica.com/herramientas/
+    about: Read the TribuCibernetica tools page and project information.
